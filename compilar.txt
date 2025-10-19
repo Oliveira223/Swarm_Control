@@ -1,0 +1,9 @@
+g++ -O2 -std=c++17 swarm.cpp -o swarm -lsfml-graphics -lsfml-window -lsfml-system
+./swarm
+
+
+# Para iniciar um VENV para python
+
+python3 -m venv venv
+source venv/bin/activate    # Linux
+venv\Scripts\activate       # Windows
